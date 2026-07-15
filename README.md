@@ -7,6 +7,7 @@ Currently deep in a Spotify-powered RPG (full-stack, React/Express/OAuth, 3D cha
 Interested in: XR/AR, 3D, physical computing, PSP aesthetics, fun web experiences, and the weirder edges of interaction design
 
 📍 Moscow / Abu Dhabi
+
 🔗 [portfolio — coming soon]
 🔗 [instagram](https://www.instagram.com/dshxlva/)
 🔗 [p5.js](https://editor.p5js.org/dsshji/sketches)
